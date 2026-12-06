@@ -1,2 +1,4 @@
 #!/bin/sh
-exec npm run typecheck
+set -e
+npm run typecheck
+npm test
